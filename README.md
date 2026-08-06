@@ -1,25 +1,26 @@
 # Career Insights Dashboard
 
-An interactive Tableau dashboard analyzing hiring trends, coursework impact, and employment outcomes for UIUC graduate students. Built as a data warehousing and business intelligence project.
+An interactive Tableau dashboard analyzing hiring trends, coursework impact, and employment outcomes for UIUC graduate students. Built for data warehousing and business intelligence analysis.
 
 ## Background
 
-Students often lack visibility into which courses, GPA ranges, and regions lead to better employment outcomes. This project builds a dimensional data warehouse from synthesized graduate hiring data (original data was confidential) and creates interactive dashboards that answer three questions: where are graduates being hired, how do GPA and coursework correlate with income, and what patterns drive unemployment.
-
-The project was recognized by faculty and recommended to the UIUC Career Center for integration into their advising tools.
+This project builds a dimensional data warehouse from synthesized graduate hiring data and creates interactive dashboards to analyze:
+1. Geographic distribution of graduate employment.
+2. Correlation between GPA, coursework selections, and starting compensation.
+3. Factor analysis associated with employment outcomes.
 
 ## Dataset
 
-Synthesized using Mockaroo to match the structure of real career outcome records. Covers job roles, annual income, GPA, coursework selections, hiring regions, and employment status across multiple graduating cohorts.
+Synthesized dataset modeled after graduate career outcome records. Includes attributes for job roles, annual compensation, GPA, course electives, hiring locations, and employment status across graduating cohorts.
 
 ## Key Findings
 
-- Higher GPA generally correlates with higher annual income across all colleges
-- Data-focused courses (Data Stats, Programming Languages) align with more job offers
-- Hiring is concentrated in tech and business hubs: DC, LA, and Chicago metro areas
-- Unemployment clusters around graduates with fewer technical electives
+- Higher GPA correlates with increased annual starting income across departments.
+- Technical and analytical coursework correlates with higher offer volume.
+- Employment distribution concentrates in major metropolitan areas (Chicago, Washington D.C., Los Angeles).
+- Unemployed outcomes show lower completion rates of technical electives.
 
-## Dashboard Preview
+## Dashboard Visualizations
 
 ![Student Hiring Data](Screenshot%20(78).png)
 
@@ -27,21 +28,24 @@ Synthesized using Mockaroo to match the structure of real career outcome records
 
 ![Academic Hiring Correlation](Screenshot%20(80).png)
 
-## Live Dashboard
+## Live Dashboards
 
-View the interactive version on Tableau Public:
+Interactive dashboards on Tableau Public:
 - [Student Hiring Data](https://public.tableau.com/app/profile/atharva.anil.sathaye/viz/DWBI_Final_Project_17442510647970/StudentHiringData?publish=yes)
 - [Employers, Roles, and Colleges](https://public.tableau.com/app/profile/atharva.anil.sathaye/viz/DWBI_Final_Project_part2/EmployersRoleCollege)
 - [Academic Hiring Correlation](https://public.tableau.com/app/profile/atharva.anil.sathaye/viz/DWBI_Final_Project_part3/AcademicHiringCorrelation)
 
-## Project Artifacts
+## Repository Files
 
-- `DWBI_Final_Project.twbx`: Packaged Tableau workbook with all dashboards
-- `DWBI Project Report.pdf`: Methodology, data model, and analysis documentation
+- `DWBI_Final_Project.twbx`: Packaged Tableau workbook containing all visualization dashboards.
+- `DWBI Project Report.pdf`: Documentation covering data modeling, ETL, and analytical methodology.
 
 ## Tech Stack
 
-Tableau, Tableau Prep, SQL, Mockaroo (data synthesis)
+- Tableau
+- Tableau Prep
+- SQL
+- Mockaroo
 
 ## Collaborators
 
@@ -52,3 +56,8 @@ Tableau, Tableau Prep, SQL, Mockaroo (data synthesis)
 ## License
 
 MIT
+
+## Author
+
+Atharva Sathaye
+
