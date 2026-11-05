@@ -1,6 +1,6 @@
 # Career Insights Dashboard
 
-An interactive Tableau dashboard analyzing hiring trends, coursework impact, and employment outcomes for UIUC graduate students. Built for data warehousing and business intelligence analysis.
+A UIUC academic Tableau project exploring hiring patterns in synthesized graduate career records. The charts illustrate relationships within this sample. They should not be used to estimate actual UIUC placement rates or the effect of coursework on employment.
 
 ## Background
 
@@ -13,7 +13,7 @@ This project builds a dimensional data warehouse from synthesized graduate hirin
 
 Synthesized dataset modeled after graduate career outcome records. Includes attributes for job roles, annual compensation, GPA, course electives, hiring locations, and employment status across graduating cohorts.
 
-## Key Findings
+## Patterns in the synthesized sample
 
 - Higher GPA correlates with increased annual starting income across departments.
 - Technical and analytical coursework correlates with higher offer volume.
