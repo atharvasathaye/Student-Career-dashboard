@@ -4,10 +4,10 @@ A UIUC academic Tableau project exploring hiring patterns in synthesized graduat
 
 ## Background
 
-This project builds a dimensional data warehouse from synthesized graduate hiring data and creates interactive dashboards to analyze:
+The project builds a dimensional data warehouse from synthesized graduate hiring data and creates interactive dashboards to analyze:
 1. Geographic distribution of graduate employment.
 2. Correlation between GPA, coursework selections, and starting compensation.
-3. Factor analysis associated with employment outcomes.
+3. Which factors go with being employed or not.
 
 ## Dataset
 
@@ -22,11 +22,11 @@ Synthesized dataset modeled after graduate career outcome records. Includes attr
 
 ## Dashboard Visualizations
 
-![Student Hiring Data](Screenshot%20(78).png)
+![Student Hiring Data](docs/images/student_hiring.png)
 
-![Employers and Roles](Screenshot%20(79).png)
+![Employers and Roles](docs/images/employers_roles.png)
 
-![Academic Hiring Correlation](Screenshot%20(80).png)
+![Academic Hiring Correlation](docs/images/academic_hiring_correlation.png)
 
 ## Live Dashboards
 
@@ -60,4 +60,3 @@ MIT
 ## Author
 
 Atharva Sathaye
-
